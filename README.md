@@ -1,18 +1,16 @@
-👋 Hi, I’m @josueramosgomez
+# 👋 Hola, soy @josueramosgomez
 
-👀 I’m interested in Data Science, Machine learning, Deep learning, AI, NLP etc.
+Desarrollo aplicaciones para resolver necesidades reales: estudiar,
+tocar y organizar el día a día. También me interesan los datos,
+el machine learning y la IA.
 
-![volcan (1)](https://user-images.githubusercontent.com/94226228/187245279-758eee1c-f4dc-40fa-b4b5-4926f5765e5b.png)![image](https://user-images.githubusercontent.com/94226228/187244406-c7cedece-7745-43da-9c87-733964635222.png)At the moment I am working on an NLP kaggle competition to predict which Tweets are about real disasters and which ones are not. I have used in this project TF-IDF with lineal model and also with bayesian model. I have obtained a 0.80049 in the leaderboard which is not bad. The last thing which I will do in this competition is to try with RNN (Recurrent Neuronal Network) trough transformers. hopefully I can reach close to 0.85.
+## 🚀 Proyectos
 
-You can have a look to the whole code below:
-https://github.com/josueramosgomez/data_science/tree/main/NLP%20disasters%20(twitter)
+- 🎸 **[Atril](https://github.com/josueramosgomez/Atril)**: convierte una canción copiada de cualquier web en una hoja de acordes limpia, con transporte de tono, setlists, modo atril para tablet y exportación a PDF.
+- 🗺️ **[Quiz Topografía](https://github.com/josueramosgomez/MOT)**: tests para preparar oposiciones, con banco de preguntas, historial y resultados.
+- 🌙 **[Little Rest](https://github.com/josueramosgomez/little-rest)**: registro del sueño y las tomas de un bebé, con historial y predicción.
 
-Here is the link to the leaderboard of the NLP competition:
-https://www.kaggle.com/competitions/nlp-getting-started/leaderboard
+## 📊 Ciencia de datos
 
-💥🚗 The last proyect I was working was a very interesting Data project to predict harmfulness of vehicles' accidents in Madrid starting from general data of the accident context. Have a look at it! 
-https://github.com/josueramosgomez/data_science/tree/main/practica%20accidentalidad%202020-2021
-
-🌿 ALL projects that are/will be uploaded are personal ones and self coded.
-
-🔨 Nowadays I am working hard to provide more content during the next weeks/months
+- **[Clasificación de tweets sobre desastres](https://github.com/josueramosgomez/data_science/tree/main/NLP%20disasters%20%28twitter%29)**: NLP con TF-IDF para una competición de Kaggle.
+- **[Accidentalidad en Madrid](https://github.com/josueramosgomez/data_science/tree/main/practica%20accidentalidad%202020-2021)**: predicción de la lesividad en accidentes de tráfico.
